@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+}
+
+header {
+    background: #353535;
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin: 0;
+}
+
+section {
+    padding: 20px;
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+}
+
+.projects {
+    margin-top: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact {
+    margin-top: 20px;
+    background: #eee;
+    padding: 20px;
+    border-radius: 10px;
+}

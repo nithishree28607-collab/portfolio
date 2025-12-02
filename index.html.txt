@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nithila Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>K. Nithila Shree</h1>
+        <p>Frontend Developer</p>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Frontend Developer skilled in HTML, CSS, JavaScript and 
+            currently learning React. I love building clean and simple web pages.
+        </p>
+    </section>
+
+    <section class="projects">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A simple, clean portfolio built using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Student Management Portal</h3>
+            <p>Full stack CRUD application using React, Node.js, and MySQL.</p>
+        </div>
+
+    </section>
+
+    <section class="contact">
+        <h2>Contact</h2>
+        <p>Email: nithilashree28607@gmail.com</p>
+        <p>Mobile: 9345328981</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
